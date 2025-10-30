@@ -1,0 +1,17 @@
+:root {
+  --ocean: #0077b6;
+  --ocean-dark: #005f87;
+  --sand: #ffe9b5;
+  --sun: #ffb703;
+  --white: #ffffff;
+  --text: #0f172a;
+  --muted: #475569;
+  --shadow: 0 8px 24px rgba(0,0,0,0.10);
+}
+
+body {
+  margin: 0;
+  font-family: 'Lora', serif;
+  color: var(--text);
+  background: linear-gradient(180deg, #eaf8ff 0%, #fef8e7 100%);
+}

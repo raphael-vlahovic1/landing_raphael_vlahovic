@@ -1,0 +1,13 @@
+.list-facts {
+  list-style: none;
+  padding-left: 0;
+  margin: 10px auto 0;
+  text-align: left;
+  max-width: 600px;
+  line-height: 1.5;
+  color: var(--muted);
+}
+
+.list-facts strong {
+  color: var(--ocean-dark);
+}

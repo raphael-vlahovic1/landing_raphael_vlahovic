@@ -1,0 +1,39 @@
+
+.cta-wrap {
+  display: flex;
+  justify-content: center;   
+  align-items: center;       
+  padding: 60px 0;
+}
+
+.cta-card {
+  background: rgb(224, 247, 250); 
+  color: rgb(0, 64, 91); ;
+  text-align: center;
+  padding: 48px 56px;
+  border-radius: 18px;
+   border: 2px solid rgb(0, 105, 148); 
+  box-shadow: 0 8px 24px rgba(0, 64, 91, 0.15);
+  max-width: 720px;
+  width: 90%;
+  margin: 0 auto; 
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.cta-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.25);
+}
+
+.cta-card h3 {
+  font-size: 28px;
+  margin-bottom: 16px;
+  letter-spacing: 0.5px;
+}
+
+.cta-card p {
+  font-size: 18px;
+  margin-bottom: 28px;
+  line-height: 1.6;
+  opacity: 0.95;
+}

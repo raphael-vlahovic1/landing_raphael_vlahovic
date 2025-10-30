@@ -1,0 +1,15 @@
+@import url("https://fonts.googleapis.com/css?family=Lora:400,700|Roboto:300,400,700");
+
+/* Imports des composants */
+@import url("components/theme.css");
+@import url("components/base.css");
+@import url("components/container.css");
+@import url("components/banner.css");
+@import url("components/button.css");
+@import url("components/cards.css");
+@import url("components/badge.css");
+@import url("components/list.css");
+@import url("components/cta.css");
+@import url("components/gallery.css");
+@import url("components/footer.css");
+@import url("components/animations.css");
